@@ -592,7 +592,7 @@ st.markdown(
     """
 | Annahme | Was außerhalb gilt |
 |---|---|
-| Eine einzige Fahrspur in einer Richtung, ohne Überholen, und gewartet wird **auf** der Spur | Kreuzungen, zweite Spuren oder Warteflächen sind nicht modelliert. Genau dieses Warten auf der Spur dürften reale Anlagen zu vermeiden suchen; geprüft ist das hier nicht. Aus der Demo folgt **nicht**, dass ein Terminal so verklemmt. |
+| Eine einzige Fahrspur in einer Richtung, ohne Überholen, und gewartet wird **auf** der Spur | Kreuzungen, zweite Spuren oder Warteflächen sind nicht modelliert. Aus der Demo folgt **nicht**, dass ein Terminal so verklemmt. |
 | Ein voller Ring rückt **nicht** gleichzeitig weiter | An dieser Festlegung hängt der gezeigte Stillstand ohne Brücke im Kern. Ein Ring, in dem alle auf einmal nachrücken, wäre ein anderes Modell. |
 | Jeder Warteplatz ist einzeln anfahrbar und verlassbar | Eine Warteschlange vor der Brücke, in der man nicht vorbeikommt, ist nicht abgebildet. |
 | Ein Container je Fahrzeug, kein Doppelspiel, keine Ausfälle, niemand wird umgesetzt | Eingriffe in den Betrieb kommen nicht vor. |
@@ -664,8 +664,9 @@ Brücke mit offenen Containern ist zu. Dann folgt keine Übergabe mehr.
     st.markdown(r"$$\pi Q = 0, \qquad \sum_z \pi_z = 1, \qquad X = \sum_{z:\ \text{Station } M \text{ arbeitet}} \pi_z\, \mu_M$$")
     st.markdown(
         """
-**Literatur:** Coffman, E. G., Elphick, M. J., Shoshani, A. (1971): System Deadlocks. *ACM Computing Surveys* 3(2), 67–78. Holt, R. C. (1972): Some
-Deadlock Properties of Computer Systems. *ACM Computing Surveys* 4(3), 179–196.
+**Literatur:** Arpaci-Dusseau, R. H. und Arpaci-Dusseau, A. C.: *Operating Systems: Three Easy Pieces*, Kapitel
+[Common Concurrency Problems](https://pages.cs.wisc.edu/~remzi/OSTEP/threads-bugs.pdf) (daraus die vier Bedingungen). Coffman, E. G., Elphick, M. J.,
+Shoshani, A. (1971): System Deadlocks. *ACM Computing Surveys* 3(2), zitiert nach diesem Kapitel.
 """
     )
 

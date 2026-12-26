@@ -81,8 +81,8 @@ ANNAHMEN_MARKDOWN = """
   Zeitpunkt ist nur im Mini-Ring durch vollständige Suche bestimmt.
 * Das zeitlose Modell des Mini-Rings erlaubt jede Reihenfolge, auch beim Blockkran. „Ende noch möglich: ja“ heißt dort nicht, dass es unter den Dauern und
   Vorfahrten des zeitlichen Laufs erreicht wird; „nein“ gilt auch für sie, soweit jeder Schritt des zeitlichen Laufs im zeitlosen Modell erlaubt ist; das ist an geprüften Läufen nachgeprüft, nicht allgemein gezeigt.
-* Die Blockierarten sind nur für exponentielle Dauern in einer Reihe und für den Durchsatz bei immer vorhandenen Aufträgen gerechnet. „BBS“ ist in der
-  Literatur nicht eindeutig; gezeigt ist die Fassung, in der der Platz der Folgestation als Zielplatz zählt.
+* Die Blockierarten sind nur für exponentielle Dauern in einer Reihe und für den Durchsatz bei immer vorhandenen Aufträgen gerechnet. Von BBS gibt es mehrere
+  Arten ([Ramesh und Manoharan 2025](https://ojs.srce.hr/crorr/article/view/32466)); gezeigt ist die Fassung, in der der Platz der Folgestation als Zielplatz zählt.
 
 **Bekannte Probleme und Unsicherheiten:**
 * Einzelne Läufe streuen stark darin, nach wie vielen Übergaben sie stehen bleiben.
